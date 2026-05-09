@@ -1,0 +1,1 @@
+ G:\\androidcompassapp\\.dart_tool\\flutter_build\\765e522e7acb8441878a00d24757e77f\\dart_build_result.json: 
